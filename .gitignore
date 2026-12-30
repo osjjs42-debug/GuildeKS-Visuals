@@ -1,0 +1,26 @@
+# Prevent accidental commits of source code, binaries, configs, or secrets
+*.jar
+*.exe
+*.dll
+*.class
+*.java
+*.ts
+*.tsx
+*.js
+*.cjs
+*.mjs
+*.json
+*.env
+*.log
+*.key
+*.pem
+*.p12
+*.zip
+*.tar.gz
+node_modules/
+build/
+dist/
+release/
+.gradle/
+.idea/
+.vscode/
